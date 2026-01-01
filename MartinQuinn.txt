@@ -1,0 +1,216 @@
+Q2.2 Starred Commands Output
+Generated on: Thu Jan  1 22:13:53 UTC 2026
+===================================================
+
+----- date -----
+Thu Jan  1 22:13:53 UTC 2026
+
+----- hostname -----
+lab000000
+
+----- arch -----
+x86_64
+
+----- uname -a -----
+Linux lab000000 5.15.0-1045-azure #52~20.04.1-Ubuntu SMP Fri Aug 18 13:12:32 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux
+
+----- uptime -----
+ 22:13:53 up 50 min,  1 user,  load average: 0.10, 0.04, 0.01
+
+----- whoami -----
+swstudent
+
+----- who -----
+swstudent pts/0        2026-01-01 21:26 (10.0.16.5)
+
+----- w -----
+ 22:13:53 up 50 min,  1 user,  load average: 0.10, 0.04, 0.01
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU WHAT
+swstuden pts/0    10.0.16.5        21:26    0.00s  0.02s  0.00s w
+
+----- top (batch mode, 1 snapshot) -----
+top - 22:13:53 up 50 min,  1 user,  load average: 0.10, 0.04, 0.01
+Tasks: 175 total,   1 running, 174 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.2 sy,  0.0 ni, 96.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   3914.1 total,   2690.8 free,    568.1 used,    655.1 buff/cache
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   3096.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0  104340  15484   8460 S   0.0   0.4   0:03.55 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_gp
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_par_gp
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 slub_flushwq
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 netns
+      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 mm_percpu_wq
+     11 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_tasks_rude_
+     12 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_tasks_trace
+     13 root      20   0       0      0      0 S   0.0   0.0   0:00.21 ksoftirqd/0
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.29 rcu_sched
+     15 root      rt   0       0      0      0 S   0.0   0.0   0:00.03 migration/0
+     17 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0
+     18 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1
+     19 root      rt   0       0      0      0 S   0.0   0.0   0:00.61 migration/1
+     20 root      20   0       0      0      0 S   0.0   0.0   0:00.16 ksoftirqd/1
+     22 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/1:0H-kblockd
+     23 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmpfs
+     24 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 inet_frag_wq
+     25 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kauditd
+     27 root      20   0       0      0      0 S   0.0   0.0   0:00.00 khungtaskd
+     28 root      20   0       0      0      0 S   0.0   0.0   0:00.00 oom_reaper
+     29 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 writeback
+     30 root      20   0       0      0      0 S   0.0   0.0   0:00.08 kcompactd0
+     31 root      25   5       0      0      0 S   0.0   0.0   0:00.00 ksmd
+     32 root      39  19       0      0      0 S   0.0   0.0   0:00.08 khugepaged
+     78 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kintegrityd
+     79 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kblockd
+     80 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 blkcg_punt_bio
+     81 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 tpm_dev_wq
+     82 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 ata_sff
+     83 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 md
+     84 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 edac-poller
+     85 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 hv_vmbus_con
+     86 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 hv_pri_chan
+     87 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 hv_sub_chan
+     88 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 devfreq_wq
+     89 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 watchdogd
+     91 root       0 -20       0      0      0 I   0.0   0.0   0:00.05 kworker/0:1H-kblockd
+     93 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kswapd0
+     94 root      20   0       0      0      0 S   0.0   0.0   0:00.00 ecryptfs-kthrea
+     96 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kthrotld
+     97 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 nfit
+     99 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh_0
+    100 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 nvme-wq
+    101 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 scsi_tmf_0
+    102 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh_1
+    104 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 nvme-reset-wq
+    105 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh_2
+    106 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 scsi_tmf_1
+    108 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh_3
+    109 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 scsi_tmf_2
+    110 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 scsi_tmf_3
+    111 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 nvme-delete-wq
+    112 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh_4
+    113 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 scsi_tmf_4
+    114 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh_5
+    115 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 scsi_tmf_5
+    119 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 vfio-irqfd-clea
+    120 root       0 -20       0      0      0 I   0.0   0.0   0:00.03 kworker/1:1H-kblockd
+    121 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 mld
+    122 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 ipv6_addrconf
+    131 root      20   0       0      0      0 S   0.0   0.0   0:00.06 hv_balloon
+    132 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kstrp
+    135 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 zswap-shrink
+    136 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/u5:0
+    141 root      20   0       0      0      0 S   0.0   0.0   0:00.08 jbd2/sda1-8
+    142 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 ext4-rsv-conver
+    183 root      19  -1   60576  25760  24256 S   0.0   0.6   0:00.76 systemd-journal
+    194 root      20   0       0      0      0 I   0.0   0.0   0:00.31 kworker/0:2-events
+    215 root      20   0       0      0      0 I   0.0   0.0   0:00.16 kworker/1:3-mm_percpu_wq
+    222 root      20   0   23132   8396   3996 S   0.0   0.2   0:00.75 systemd-udevd
+    244 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 cryptd
+    290 root      20   0    4028   3024   2020 S   0.0   0.1   0:01.28 hv_kvp_daemon
+    396 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kaluad
+    397 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kmpath_rdacd
+    398 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kmpathd
+    399 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kmpath_handlerd
+    400 root      rt   0  280272  18080   8212 S   0.0   0.5   0:00.30 multipathd
+    452 root      20   0    8304   7716   1844 S   0.0   0.2   0:00.24 haveged
+    489 root      20   0    2496    508    448 S   0.0   0.0   0:00.00 bpfilter_umh
+    529 systemd+  20   0   27412   7532   6668 S   0.0   0.2   0:00.04 systemd-network
+    532 systemd+  20   0   24692  12276   8216 S   0.0   0.3   0:00.09 systemd-resolve
+    603 root      20   0       0      0      0 S   0.0   0.0   0:00.00 jbd2/sdb1-8
+    604 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 ext4-rsv-conver
+    636 root      20   0  237404   7444   6520 S   0.0   0.2   0:00.16 accounts-daemon
+    637 root      20   0    2548    716    648 S   0.0   0.0   0:00.00 acpid
+    638 avahi     20   0    8540   3484   3168 S   0.0   0.1   0:00.04 avahi-daemon
+    640 root      20   0   25896   8800   7032 S   0.0   0.2   0:00.02 cupsd
+    642 message+  20   0    8728   5636   3912 S   0.0   0.1   0:00.53 dbus-daemon
+    643 root      20   0  260960  20484  16092 S   0.0   0.5   0:00.19 NetworkManager
+    645 root      20   0    7160   3680   3408 S   0.0   0.1   0:00.00 dundee
+    651 root      20   0   81836   3656   3368 S   0.0   0.1   0:00.09 irqbalance
+    652 root      20   0   37336  20428  11768 S   0.0   0.5   0:00.13 networkd-dispat
+    653 root      20   0    9520   5892   5304 S   0.0   0.1   0:00.03 ofonod
+    655 root      20   0  235012   9972   6612 S   0.0   0.2   0:00.39 polkitd
+    659 syslog    20   0  224528   4964   3896 S   0.0   0.1   0:00.15 rsyslogd
+    664 root      20   0 1849364  44224  24348 S   0.0   1.1   0:02.69 snapd
+    666 root      20   0  234744   6016   5484 S   0.0   0.2   0:00.03 switcheroo-cont
+    668 root      20   0   17548   8376   7340 S   0.0   0.2   0:00.15 systemd-logind
+    671 root      20   0  393236  12380  10452 S   0.0   0.3   0:00.08 udisksd
+    672 root      20   0   13692   5056   4476 S   0.0   0.1   0:00.01 wpa_supplicant
+    680 avahi     20   0    8348    316      0 S   0.0   0.0   0:00.00 avahi-daemon
+    704 root      20   0  176360  14760  11152 S   0.0   0.4   0:00.05 cups-browsed
+    713 root      20   0  315108  11316   9508 S   0.0   0.3   0:00.08 ModemManager
+    736 root      20   0   10344    508      0 S   0.0   0.0   0:00.00 xrdp-sesman
+    750 root      20   0  115752  23140  14912 S   0.0   0.6   0:00.08 unattended-upgr
+    756 _chrony   20   0    4828   2484   2160 S   0.0   0.1   0:00.77 chronyd
+    757 _chrony   20   0    4696    196      0 S   0.0   0.0   0:00.00 chronyd
+    790 xrdp      20   0   10464    608      0 S   0.0   0.0   0:00.00 xrdp
+    813 root      20   0    8548   2888   2672 S   0.0   0.1   0:00.00 cron
+    821 root      20   0   28808  21276   9028 S   0.0   0.5   0:00.26 python3
+    822 whoopsie  20   0  175268  12024  10596 S   0.0   0.3   0:00.01 whoopsie
+    823 daemon    20   0    3804   2424   2248 S   0.0   0.1   0:00.00 atd
+    829 root      20   0    7360   2192   2068 S   0.0   0.1   0:00.00 agetty
+    835 kernoops  20   0   11268    448      0 S   0.0   0.0   0:00.00 kerneloops
+    837 kernoops  20   0   11268    444      0 S   0.0   0.0   0:00.00 kerneloops
+    846 root      20   0  238636   8344   7360 S   0.0   0.2   0:00.01 gdm3
+    847 root      20   0   12192   6784   5940 S   0.0   0.2   0:00.00 sshd
+    852 root      20   0  165956   8928   7812 S   0.0   0.2   0:00.02 gdm-session-wor
+    860 root      20   0  402464  30548  10712 S   0.0   0.8   0:04.09 python3
+    865 gdm       20   0   19288   9788   8092 S   0.0   0.2   0:00.14 systemd
+    866 gdm       20   0  105204   4664      4 S   0.0   0.1   0:00.00 (sd-pam)
+    873 gdm        9 -11  803884  14216  12296 S   0.0   0.4   0:00.06 pulseaudio
+    877 gdm       20   0  160808   5472   5020 S   0.0   0.1   0:00.01 gdm-wayland-ses
+    879 gdm       20   0    7116   3936   3580 S   0.0   0.1   0:00.01 dbus-daemon
+    892 gdm       20   0    5296   1100    928 S   0.0   0.0   0:00.00 dbus-run-sessio
+    893 gdm       20   0    7664   4680   3812 S   0.0   0.1   0:00.09 dbus-daemon
+    894 gdm       20   0  482892  16976  12744 S   0.0   0.4   0:00.10 gnome-session-b
+    895 rtkit     21   1  152936   3040   2808 S   0.0   0.1   0:00.03 rtkit-daemon
+    944 gdm       20   0 3779100 196392 108860 S   0.0   4.9   0:03.99 gnome-shell
+   1028 root      20   0 3549048 118600  49280 S   0.0   3.0   2:13.89 LabServicesAgen
+   1087 gdm       20   0  305296   6352   5796 S   0.0   0.2   0:00.00 at-spi-bus-laun
+   1093 gdm       20   0    7116   4124   3768 S   0.0   0.1   0:00.00 dbus-daemon
+   1121 gdm       20   0  147956  47096  35056 S   0.0   1.2   0:00.06 Xwayland
+   1304 gdm       20   0  234756   8128   5516 S   0.0   0.2   0:00.00 xdg-permission-
+   1308 root      20   0  242976   9624   8500 S   0.0   0.2   0:00.04 upowerd
+   1320 gdm       20   0  162776   6964   6340 S   0.0   0.2   0:00.00 at-spi2-registr
+   1321 gdm       20   0 2597592  27040  21704 S   0.0   0.7   0:00.06 gjs
+   1331 gdm       20   0  463708  11704   8516 S   0.0   0.3   0:00.01 gsd-sharing
+   1332 gdm       20   0  337216  20964  16392 S   0.0   0.5   0:00.07 gsd-wacom
+   1334 gdm       20   0  486404  22280  17516 S   0.0   0.6   0:00.09 gsd-color
+   1335 gdm       20   0  337496  21288  16744 S   0.0   0.5   0:00.06 gsd-keyboard
+   1336 gdm       20   0  247260  11220   9820 S   0.0   0.3   0:00.01 gsd-print-notif
+   1337 gdm       20   0  456260   5900   5308 S   0.0   0.1   0:00.01 gsd-rfkill
+   1338 gdm       20   0  314220  11908   8964 S   0.0   0.3   0:00.01 gsd-smartcard
+   1339 gdm       20   0  372676  18080  14084 S   0.0   0.5   0:00.02 gsd-datetime
+   1340 gdm       20   0  606364  23448  18484 S   0.0   0.6   0:00.08 gsd-media-keys
+   1351 gdm       20   0  234668   5720   5224 S   0.0   0.1   0:00.00 gsd-screensaver
+   1352 gdm       20   0  318412   8876   7864 S   0.0   0.2   0:00.00 gsd-sound
+   1354 gdm       20   0  308720   8704   6044 S   0.0   0.2   0:00.00 gsd-a11y-settin
+   1367 gdm       20   0  310788   7188   6516 S   0.0   0.2   0:00.07 gsd-housekeepin
+   1372 gdm       20   0  338456  21836  17172 S   0.0   0.5   0:00.08 gsd-power
+   1398 gdm       20   0  341344  16944  13024 S   0.0   0.4   0:00.02 gsd-printer
+   1433 colord    20   0  245448  14616   9520 S   0.0   0.4   0:00.12 colord
+   1470 gdm       20   0  383840  10324   6812 S   0.0   0.3   0:00.02 ibus-daemon
+   1476 gdm       20   0  235684   7012   6364 S   0.0   0.2   0:00.00 ibus-dconf
+   1479 gdm       20   0  314476  55088  43024 S   0.0   1.4   0:00.11 ibus-x11
+   1484 gdm       20   0  235664   7260   6604 S   0.0   0.2   0:00.01 ibus-portal
+   1498 gdm       20   0  161856   7048   6408 S   0.0   0.2   0:00.00 ibus-engine-sim
+   1914 root      20   0   13996   9080   7612 S   0.0   0.2   0:00.01 sshd
+   1917 swstude+  20   0   19168  10004   8356 S   0.0   0.2   0:00.10 systemd
+   1918 swstude+  20   0  105608   5236      4 S   0.0   0.1   0:00.00 (sd-pam)
+   1923 swstude+  20   0  279496  14348  12500 S   0.0   0.4   0:00.04 pulseaudio
+   1941 swstude+  20   0    7116   3932   3580 S   0.0   0.1   0:00.00 dbus-daemon
+   2040 swstude+  20   0   14132   6096   4600 S   0.0   0.2   0:00.26 sshd
+   2041 swstude+  20   0   10048   5136   3468 S   0.0   0.1   0:00.02 bash
+   2279 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker/1:1-cgroup_destroy
+   2925 root      20   0       0      0      0 I   0.0   0.0   0:00.24 kworker/0:0-mm_percpu_wq
+   5737 root      20   0       0      0      0 I   0.0   0.0   0:00.03 kworker/u4:2-events_unbound
+   6513 root      20   0       0      0      0 I   0.0   0.0   0:00.03 kworker/u4:1-ext4-rsv-conversion
+   8052 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker/u4:0
+   8188 swstude+  20   0    8756   3572   3132 S   0.0   0.1   0:00.00 bash
+   8198 swstude+  20   0   11004   3904   3260 R   0.0   0.1   0:00.00 top
+
+----- history -----
+
